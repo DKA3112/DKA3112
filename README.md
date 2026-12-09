@@ -42,14 +42,21 @@ I'm a chemical engineer who works where **fluid mechanics meets drug delivery**.
 
 ---
 
-## 📄 Publications and talks
+## 📄 Publications
 
 - **D. K. Aravind**, M. A. Mir, T. Komut, M. S. Tirumkudulu. *A viscometer for shear-thinning power-law liquids using a measure of smear length.* **Soft Matter** 22 (46), 7855-7866 (2026). [![DOI](https://img.shields.io/badge/DOI-10.1039%2Fd6sm00778c-0F6E56?style=flat-square)](https://doi.org/10.1039/d6sm00778c) ![published](https://img.shields.io/badge/published-2026-2F855A?style=flat-square)
 - **D. K. Aravind**\*, M. S. Tirumkudulu. *Predicting drug release from oral osmotic tablets: a finite-element model.* **J. Drug Deliv. Sci. Technol.**, under revision. Preprint: [![SSRN](https://img.shields.io/badge/SSRN-10.2139%2Fssrn.7211175-1F5F8B?style=flat-square)](https://doi.org/10.2139/ssrn.7211175) ![under revision](https://img.shields.io/badge/under%20revision-2026-E3A008?style=flat-square)
-- Oral presentation accepted at the **XX International Congress on Rheology (ICR 2027)**, Guangzhou, China: *A viscometer for shear-thinning power-law liquids using a measure of smear length* (session P06: Microrheology, nano- and microfluidics, thin films confined flows) ![accepted](https://img.shields.io/badge/talk-accepted-2F855A?style=flat-square)
-- Oral short talk accepted at the **6th European Conference on Pharmaceutics (ECP 2027)**, Malmö, Sweden: *Predicting drug release from oral osmotic tablets: a finite-element model* (session: Oral Drug Delivery, CDD and Additive Manufacturing, 7 Apr 2027) ![accepted](https://img.shields.io/badge/talk-accepted-2F855A?style=flat-square)
-- Abstract accepted at **AAPS PharmSci 360** (2025)
-- Oral talk accepted and poster presented at **CompFlu 2025**
+
+---
+
+## 🎤 Conference talks
+
+| | Conference | Talk | Format | When |
+|:-:|---|---|---|---|
+| 🇨🇳 | **ICR 2027**<br><sub>XX International Congress on Rheology · Guangzhou, China</sub> | *A viscometer for shear-thinning power-law liquids using a measure of smear length*<br><sub>Session P06: Microrheology, nano- and microfluidics, thin films confined flows</sub> | Oral | 2027 · upcoming |
+| 🇸🇪 | **ECP 2027**<br><sub>6th European Conference on Pharmaceutics · Malmö, Sweden</sub> | *Predicting drug release from oral osmotic tablets: a finite-element model*<br><sub>Session: Oral Drug Delivery, CDD and Additive Manufacturing</sub> | Oral short talk | 7 Apr 2027 · upcoming |
+| 🇮🇳 | **CompFlu 2025** | *Flow profile of a liquid droplet being smeared onto a substrate*<br><sub>Interfacial Flow and Instability</sub> | Oral and poster | 2025 |
+| 🇺🇸 | **AAPS PharmSci 360** | Abstract accepted | Abstract | 2025 |
 
 ---
 
